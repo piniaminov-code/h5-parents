@@ -13,8 +13,8 @@
     --cream:#faf6ef; --ink:#1e2a38; --muted:#4e5d6e; --card:#ffffff; --heart:#e0393e;
   }
   *{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:'Heebo',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--cream);color:var(--ink);line-height:1.55;min-height:100vh}
-  .page{max-width:560px;margin:0 auto;padding:0 18px 40px}
+  body{font-family:'Heebo',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--cream);color:var(--ink);line-height:1.55;min-height:100vh;overflow-wrap:anywhere}
+  .page{max-width:560px;margin:0 auto;padding:0 18px}
   header{background:linear-gradient(180deg,#ffffff 0%,#f2f8fc 100%);border-bottom:3px solid var(--blue);padding:22px 18px 18px;text-align:center}
   .logo{width:104px;height:104px;object-fit:contain;margin-bottom:8px}
   .school{font-size:1.06rem;font-weight:600;color:var(--blue-dark)}
@@ -26,7 +26,7 @@
   .formcard{background:var(--card);border-radius:18px;padding:14px 10px 6px;box-shadow:0 4px 18px rgba(6,104,168,.10);border:1px solid #e8eef3;overflow:hidden}
   .formcard iframe{display:block;width:100%;height:1250px;border:0}
   @media (max-width:480px){ .formcard iframe{height:1400px} }
-  footer{text-align:center;color:var(--muted);font-size:.9rem;margin-top:24px}
+  footer{max-width:560px;margin:24px auto 0;padding:0 18px 40px;text-align:center;color:var(--muted);font-size:.9rem}
 </style>
 </head>
 <body>
@@ -40,10 +40,10 @@
   <p class="lead">ביום ב׳ 2/11 מתקיימת ישיבת הנהגת שכבה ה׳ עם שרית המנהלת. כתבו כאן שאלה או נושא שחשוב לכם שיועלה, וההנהגה תרכז ותעביר בשם ההורים.</p>
   <p class="privacy" id="priv"><span class="dot" aria-hidden="true">♥</span><span>התשובות מגיעות רק לרכז השכבה ואינן גלויות לשאר ההורים. אפשר לכתוב גם בלי שם.</span></p>
   <div class="formcard">
-    <iframe id="gform" title="טופס שאלות להנהגת שכבה ה׳" marginheight="0" marginwidth="0">הדפדפן שלכם לא תומך בטפסים מוטמעים. אפשר לפתוח את הטופס ישירות.</iframe>
+    <iframe id="gform" title="טופס שאלות להנהגת שכבה ה׳" marginheight="0" marginwidth="0"><a href="https://docs.google.com/forms/d/e/1FAIpQLSfvwmJoecGIYajTS9ktz79roG8EeQMfg0W4VDvwIrDFNDJqGw/viewform">לפתיחת הטופס בחלון נפרד</a></iframe>
   </div>
-  <footer>הנהגת שכבה ה׳ • בית החינוך אריק איינשטיין, נווה גן</footer>
 </main>
+<footer>הנהגת שכבה ה׳ • בית החינוך אריק איינשטיין, נווה גן</footer>
 <script>
 const IDS = {
   prod: "1FAIpQLSfvwmJoecGIYajTS9ktz79roG8EeQMfg0W4VDvwIrDFNDJqGw",
